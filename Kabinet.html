@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENSORIKA - Login</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-image: url('https://yandex-images.clstorage.net/4NuW7S239/023aa7Fkf/VRkSecOtz1A1Er2wAU7RIGaWAD2oquaFCt0GfKpLFCl522_hnLm-GfGvdsbWVAaVw5vlt1ZmFxXLL9MWxJ0sAlAABkT6lIJoKA6guFh67HAjtwEFcFpCGBLxNjG2B_yEyVvXTSQUJ9gMQluPrxkvvP6S8ArqJ-q4d2OLm9kkOe-JxUMw0vlfTLmOLUTc8rl8g_54XYjiajzqcar9TuesOCmXY5WkwBecsPJ_t7ONI7XmwnAWK0eOoAeDz5uZ-G1vFf3rvHZ5R0wp7p30LNZpqGN-wAnUZpYo6vW6sQbzrFR54xe1LIBTdDDOf0__zZvNjpqALkP3EqSnM4er7ejBLw1NY8AWvasMrXIlINTi9axnejQhMHpC2GrFykmGmzRc5XM3gfDsq9QAxhvTNwEDbcLCEJ6D_1ZQ5_PbFxnAue891esgJkV3kOGeNTCEUi2Aax589YyiQlC2bbptmpMURAGTG3mIkOfoZKq3H5PVvzkK1swWp08GxLuHh9-xFNnXqY1X9EYJaxAl3nFYyN4tNHcCLC1E5iY00k1SFY5zLLil6wPxXAQjyPiSJ78_VVv9HlJs2sfHirgvg4-DGcztL40Jd4xmCR88LSYpdGTuuSC3IjyRhL5u6AZVrhXSexxwYffXVZyYQ_ToYvcn26knaYKysK4nv3okF3ffI2mgyeMtReu40o0jmO2CLUz0yqWko4pANTgaFiTScQKFkhekYHXbY3UU0EtAbFYrJ0MVa33CwogiT5d2yI8jj_tFAPHbDVVrKPp15yzVehnA-L7xmLO6uLXcDs6ofoWmvf4bWGAt4_etHEArgEjq76dPhQft9rqUZsfvSsA70yMPAZTFd8kV64DqrSuwkcotSITa3RxjdrxdxFKuNHb1Fp0-R7BYeRfDcfyEJ5zAylvfP9UD8ZaCDMZ3f0Y073_ns70UORsxgQdw9vEPyLWOESgQuvl8l4IgNZQuSoC6oa79zgfI');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .login-container {
+            background-color: white;
+            width: 400px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .company-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .remember-me input {
+            margin-right: 8px;
+        }
+
+        .login-btn {
+            background-color: #7b5fbb;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+
+        .login-btn:hover {
+            background-color: #6a4e9c;
+        }
+
+        .forgot-password {
+            text-align: center;
+            font-size: 14px;
+            color: #007bff;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .powered-by {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="powered-by">Powered by HOLLINOP</div>
+
+    <div class="login-container">
+        <div class="logo-container">
+            <div class="company-name">OOO "SENSORIKA"</div>
+            <img src="https://education.t8s.ru/Files/Education.t8s.ru/Photos/llk14353.atg.png" alt="Sensorika Logo"
+                class="logo">
+        </div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Логин:</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Пароль:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="remember-me">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember">Запомнить</label>
+            </div>
+
+            <a href="https://education.t8s.ru/Student" type="submit" class="login-btn">Войти</a>
+
+            <a href="#" class="forgot-password">Забыли пароль?</a>
+        </form>
+    </div>
+
+    <script>
+
+        document.getElementById('loginForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            if (username && password) {
+                alert('Login successful!');
+
+            } else {
+                alert('Please fill in all fields');
+            }
+        });
+    </script>
+</body>
+
+</html>
